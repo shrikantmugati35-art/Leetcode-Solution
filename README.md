@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0042-trapping-rain-water) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0059-spiral-matrix-ii) |
@@ -379,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0001-two-sum) |
+| [0037-sudoku-solver](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0138-copy-list-with-random-pointer](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0138-copy-list-with-random-pointer) |
@@ -482,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0047-permutations-ii) |
@@ -651,6 +655,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0051-n-queens) |
 ## Bracket Sequences
 |  |
@@ -903,4 +908,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1143-longest-common-subsequence) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
