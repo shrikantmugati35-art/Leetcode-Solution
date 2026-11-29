@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0287-find-the-duplicate-number) |
 | [0295-find-median-from-data-stream](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0567-permutation-in-string) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0322-coin-change) |
+| [0392-is-subsequence](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0509-fibonacci-number) |
@@ -426,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0451-sort-characters-by-frequency) |
