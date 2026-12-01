@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0070-climbing-stairs) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0044-wildcard-matching) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0455-assign-cookies) |
 | [0646-maximum-length-of-pair-chain](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0646-maximum-length-of-pair-chain) |
@@ -428,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0038-count-and-say) |
+| [0044-wildcard-matching](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0072-edit-distance) |
@@ -467,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0024-swap-nodes-in-pairs) |
+| [0044-wildcard-matching](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0143-reorder-list) |
