@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0072-edit-distance) |
+| [0096-unique-binary-search-trees](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0118-pascals-triangle](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0198-house-robber) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0231-power-of-two](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0279-perfect-squares) |
@@ -698,6 +700,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0102-binary-tree-level-order-traversal) |
@@ -774,6 +777,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0102-binary-tree-level-order-traversal) |
@@ -850,6 +854,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
