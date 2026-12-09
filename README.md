@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0169-majority-element) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0118-pascals-triangle](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0279-perfect-squares) |
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0138-copy-list-with-random-pointer](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0169-majority-element) |
@@ -441,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0072-edit-distance) |
+| [0139-word-break](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0242-valid-anagram) |
@@ -471,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0139-word-break) |
 | [0692-top-k-frequent-words](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0692-top-k-frequent-words) |
 ## Recursion
 |  |
@@ -492,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1137-n-th-tribonacci-number) |
 ## Backtracking
@@ -928,4 +934,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0037-sudoku-solver) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
