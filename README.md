@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2418-sort-the-people) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2596-check-knight-tour-configuration](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2596-check-knight-tour-configuration) |
 | [2614-prime-in-diagonal](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2614-prime-in-diagonal) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2951-find-the-peaks](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2951-find-the-peaks) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0861-score-after-flipping-matrix](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0861-score-after-flipping-matrix) |
 | [0867-transpose-matrix](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0867-transpose-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1901-find-a-peak-element-ii) |
+| [2596-check-knight-tour-configuration](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2596-check-knight-tour-configuration) |
 | [2614-prime-in-diagonal](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2614-prime-in-diagonal) |
 ## Simulation
 |  |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2169-count-operations-to-obtain-zero](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2169-count-operations-to-obtain-zero) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+| [2596-check-knight-tour-configuration](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2596-check-knight-tour-configuration) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2974-minimum-number-game](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2974-minimum-number-game) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
@@ -787,6 +790,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2331-evaluate-boolean-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2596-check-knight-tour-configuration](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2596-check-knight-tour-configuration) |
 ## Binary Tree
 |  |
 | ------- |
@@ -855,6 +859,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2596-check-knight-tour-configuration](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2596-check-knight-tour-configuration) |
 ## Binary Lifting
 |  |
 | ------- |
