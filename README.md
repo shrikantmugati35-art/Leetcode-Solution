@@ -523,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0494-target-sum) |
+| [0797-all-paths-from-source-to-target](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [1079-letter-tile-possibilities](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1079-letter-tile-possibilities) |
 ## Counting
 |  |
@@ -786,6 +787,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0669-trim-a-binary-search-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0669-trim-a-binary-search-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0797-all-paths-from-source-to-target](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0897-increasing-order-search-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0897-increasing-order-search-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1971-find-if-path-exists-in-graph) |
@@ -859,6 +861,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0797-all-paths-from-source-to-target](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1971-find-if-path-exists-in-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2596-check-knight-tour-configuration](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/2596-check-knight-tour-configuration) |
@@ -957,5 +960,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1971-find-if-path-exists-in-graph) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0797-all-paths-from-source-to-target) |
 <!---LeetCode Topics End-->
