@@ -787,6 +787,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0501-find-mode-in-binary-search-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -868,6 +869,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0547-number-of-provinces](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -971,6 +973,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0547-number-of-provinces) |
 | [1584-min-cost-to-connect-all-points](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
@@ -978,6 +981,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0547-number-of-provinces) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/shrikantmugati35-art/Leetcode-Solution/tree/master/0802-find-eventual-safe-states) |
